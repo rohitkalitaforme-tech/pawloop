@@ -1,0 +1,11 @@
+{
+  "name": "pawloop-gif-creator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original meme animal GIFs and looping reaction stickers showcase & caption remix studio.",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "generate-gifs": "node scripts/generate-gifs.mjs"
+  }
+}
